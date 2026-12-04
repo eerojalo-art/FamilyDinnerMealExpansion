@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mealexpansion"
+version = "0.1.0"
+description = "Gently expand a family's dinner rotation with healthy bridge meals (Issue #1004)."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+mealexpansion = "mealexpansion.cli:main"
+
+[tool.setuptools]
+packages = ["mealexpansion"]
+
+[tool.setuptools.package-data]
+mealexpansion = ["web/*"]

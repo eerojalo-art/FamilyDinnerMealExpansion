@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Family Dinners</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <h1 class="brand"><span aria-hidden="true">🍲</span> <span data-i18n="brand">Family Dinners</span></h1>
+      <div class="top-right">
+        <nav data-i18n-label="nav.label" aria-label="Sections">
+          <ul class="tabs">
+            <li><button type="button" class="tab" data-tab="week" data-i18n="tab.week" aria-current="page">This week</button></li>
+            <li><button type="button" class="tab" data-tab="progress" data-i18n="tab.progress">Progress</button></li>
+            <li><button type="button" class="tab" data-tab="settings" data-i18n="tab.settings">Settings</button></li>
+          </ul>
+        </nav>
+        <div class="lang" role="group" data-i18n-label="lang.label" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="fi" lang="fi" aria-label="Suomi">FI</button>
+          <button type="button" class="lang-btn" data-lang="en" lang="en" aria-label="English">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <p id="loading" class="muted" data-i18n="loading">Loading…</p>
+    <section id="tab-week" class="tab-panel" hidden></section>
+    <section id="tab-progress" class="tab-panel" hidden></section>
+    <section id="tab-settings" class="tab-panel" hidden></section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
